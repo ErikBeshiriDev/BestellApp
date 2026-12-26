@@ -137,59 +137,8 @@
     }
 }
 
-@media (min-width: 884px) {
+/*@media (min-width: 884px) {
     .responsive_navigation {
         display: none;
     }
-}
-
-@media (max-width: 884px) {
-    .your_basket_zone {
-        display: none;
-    }
-
-    .basket_dialog .your_basket_zone {
-        display: block;
-    }
-
-    .content_wrapper_version_1 {
-        justify-content: center;
-        align-items: center;
-        padding-left: 0;
-        margin: 0;
-        padding: 0;
-    }
-
-    .meal_categorys_menu_1,
-    .meal_categorys_menu_2_and_3 {
-        max-width: 80%;
-        padding-left: 0;
-        margin: 0 64px;
-        padding: 0;
-        align-self: center;
-        margin-right: auto;
-    }
-}
-
-@media (max-width: 449px) {
-    .meal_categorys_menu_1,
-    .meal_categorys_menu_2_and_3 {
-        height: auto;
-        margin: 0 32px;
-    }
-}
-
-@media (max-width: 349px) {
-    .meal_categorys_menu_1,
-    .meal_categorys_menu_2_and_3 {
-        height: auto;
-    }
-
-    .basket_dialog[open] {
-        width: min(92vw, 440px);
-        max-height: 90vh;
-        margin: auto;
-        border-radius: 16px;
-        overflow: hidden;
-    }
-}
+}*/ 
